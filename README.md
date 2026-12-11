@@ -72,22 +72,17 @@ My goal is to build impactful, real-world solutions. Moving forward, I am diving
 ---
 # Activity
 
-<table align="center">
-  <tr>
-    <td>
-      <img src="./profile/stats.svg" width="420" alt="GitHub Stats"/>
-    </td>
-    <td>
-      <img src="./profile/top-langs.svg" width="420" alt="Top Languages"/>
-    </td>
+<table align="center">   
+  <tr>    
+    <td>       
+      <img src="./profile/stats.svg" width="420" alt="GitHub Stats"/>     
+    </td>     
+    <td>      
+      <img src="./profile/top-langs.svg" width="420" alt="Top Languages"/>     
+    </td>   
   </tr>
 </table>
 
-<table align="center">
-  <tr>
-    <td align="center" width="890">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=ParthMalekar16&theme=github-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&area=true&area_color=0d1117"
-           width="860"/>
-    </td>
-  </tr>
-</table>
+<div align="center">  
+  <img src="https://raw.githubusercontent.com/ParthMalekar16/ParthMalekar16/output/activity-graph.svg" width="95%" alt="GitHub Activity Graph"/>
+</div>
