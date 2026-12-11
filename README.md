@@ -75,16 +75,10 @@ My goal is to build impactful, real-world solutions. Moving forward, I am diving
 <table align="center">
   <tr>
     <td>
-      <img
-        src="https://github-readme-stats-39i6.vercel.app/api?username=ParthMalekar16&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&cache_seconds=21600"
-        width="420" height="180"
-      />
+      <img src="./profile/stats.svg" width="420" alt="GitHub Stats"/>
     </td>
     <td>
-      <img
-        src="https://github-readme-stats-39i6.vercel.app/api/top-langs/?username=ParthMalekar16&layout=compact&hide=html,css,dockerfile,plpgsql&langs_count=6&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&cache_seconds=21600"
-        width="420" height="180"
-      />
+      <img src="./profile/top-langs.svg" width="420" alt="Top Languages"/>
     </td>
   </tr>
 </table>
